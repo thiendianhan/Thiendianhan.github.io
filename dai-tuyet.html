@@ -253,6 +253,17 @@ details.more .lbl{margin-left:0}
 .legend-end{font-family:var(--sans);font-size:.92rem}
 .legend-end li{list-style:none;border-left:4px solid var(--lc);padding:.15rem .7rem;margin:.45rem 0}
 .legend-end ul{padding:0}
+/* ---- Chế độ tối: các khung của phần Đại Tuyết ---- */
+@media (prefers-color-scheme:dark){
+  details.more{background:var(--surface);border-color:#3A4660}
+  details.more summary{color:#C9D4E5}
+  .nowyear{background:#1F2A40;border:1px solid #3A4660}
+  .todo{background:#151B27;color:var(--text);border:1px solid #2F3A52}
+  .tl li::before{background:var(--snow);border-color:#8FA0BF}
+  .tl .band{background:#2A3550;color:#C9D4E5}
+  .tl .band.yb{background:#3B2D1F;color:#F0C995}
+  .epi .orig{color:#EEF2F6}
+}
 </style>
 </head>
 <body>
