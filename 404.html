@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lạc giữa trời đất · Thiên Địa Nhân</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Trang bạn tìm không có ở đây. Quay về Thiên Địa Nhân để đọc seri 24 tiết khí.">
+<meta name="theme-color" content="#0d1424">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Be+Vietnam+Pro:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{ --ink:#0d1424; --paper:#f4efe4; --brass:#c9a24a; --brass-dim:#8a723a; --line:#3a4560; --text-soft:#c9d2e8; --text-dim:#8f9ab8; }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; height:100%; }
+  body{
+    min-height:100%; display:flex; align-items:center; justify-content:center;
+    background:radial-gradient(ellipse at 50% 30%, #1b2540 0%, var(--ink) 60%, #090e1a 100%);
+    color:var(--text-soft); font-family:'Be Vietnam Pro',sans-serif; font-weight:300; line-height:1.75;
+    -webkit-font-smoothing:antialiased; padding:40px 24px; text-align:center;
+  }
+  main{ max-width:520px; }
+  .wheel{ width:150px; height:150px; margin:0 auto 28px; display:block; }
+  .wheel .dot{ transform-origin:75px 75px; animation:orbit 24s linear infinite; }
+  @keyframes orbit{ to{ transform:rotate(360deg); } }
+  @media (prefers-reduced-motion:reduce){ .wheel .dot{ animation:none; } }
+  .zh{ font-family:'Noto Serif TC','Songti SC','SimSun',serif; color:var(--brass-dim); letter-spacing:.3em; font-size:.95rem; }
+  h1{ font-family:'Cormorant Garamond',serif; font-weight:500; font-size:clamp(2.2rem,7vw,3rem); color:var(--paper); line-height:1.15; margin:10px 0 16px; }
+  p{ color:var(--text-dim); margin:0 0 12px; }
+  .actions{ margin-top:30px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  a.btn{ display:inline-block; padding:10px 20px; border:1px solid var(--brass-dim); border-radius:999px; color:var(--paper); text-decoration:none; font-size:.92rem; transition:border-color .25s, background .25s; }
+  a.btn:hover, a.btn:focus-visible{ border-color:var(--brass); background:rgba(201,162,74,.08); outline:none; }
+  a.btn.primary{ background:var(--brass); border-color:var(--brass); color:var(--ink); font-weight:500; }
+  a.btn.primary:hover{ background:#d8b45e; }
+  .offline{ display:none; }
+  body.is-offline .offline{ display:block; }
+  body.is-offline .notfound{ display:none; }
+</style>
+</head>
+<body>
+<main>
+  <svg class="wheel" viewBox="0 0 150 150" aria-hidden="true">
+    <circle cx="75" cy="75" r="66" fill="none" stroke="#3a4560"/>
+    <g stroke="#c9a24a" stroke-linecap="round">
+      <line x1="75" y1="9" x2="75" y2="20" stroke-width="1.8"/>
+      <line x1="141" y1="75" x2="130" y2="75" stroke-width="1.8"/>
+      <line x1="75" y1="141" x2="75" y2="130" stroke-width="1.8"/>
+      <line x1="9" y1="75" x2="20" y2="75" stroke-width="1.8"/>
+    </g>
+    <circle cx="75" cy="75" r="6" fill="#c9a24a"/>
+    <g class="dot"><circle cx="75" cy="9" r="4.5" fill="#fff6da"/></g>
+  </svg>
+  <div class="zh">天 · 地 · 人</div>
+  <div class="notfound">
+    <h1>Lạc giữa trời đất</h1>
+    <p>Trang bạn tìm không có ở đây. Có thể đường dẫn bị gõ nhầm, hoặc bài này chưa tới tiết để đăng.</p>
+  </div>
+  <div class="offline">
+    <h1>Đang mất kết nối</h1>
+    <p>Trang này chưa được lưu để đọc khi không có mạng. Những bài bạn đã mở trước đó vẫn đọc lại được.</p>
+  </div>
+  <div class="actions">
+    <a class="btn primary" href="/">Về trang chủ</a>
+    <a class="btn" href="/bai-so-0-truoc-khi-co-ten-goi.html">Đọc bài mở đầu</a>
+  </div>
+</main>
+<script>if(!navigator.onLine){document.body.classList.add("is-offline");}</script>
+</body>
+</html>
