@@ -36,6 +36,9 @@ self.addEventListener("fetch", (e) => {
   const sameOrigin = url.origin === self.location.origin;
   if (!sameOrigin && !isFont(url)) return;
 
+  // Nhạc: để trình duyệt tự phát theo từng đoạn, không giữ trong bộ nhớ
+  if (url.pathname.endsWith(".mp3") || req.headers.has("range")) return;
+
   // Trang HTML: mạng trước
   if (req.mode === "navigate" || (sameOrigin && (req.headers.get("accept") || "").includes("text/html"))) {
     e.respondWith(
